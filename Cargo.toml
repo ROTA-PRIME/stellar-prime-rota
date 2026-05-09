@@ -1,0 +1,7 @@
+[workspace]
+name = "stellar-rota-prime"
+members = ["contract"]
+resolver = "2"
+
+[workspace.dependencies]
+soroban-sdk = "22.0.0"
